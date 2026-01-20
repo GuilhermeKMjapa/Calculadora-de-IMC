@@ -1,0 +1,6 @@
+.container {
+  min-width: 400px;
+  min-height: 400px;
+  background-color: rgb(37, 36, 40);
+  padding: 2rem;
+}
